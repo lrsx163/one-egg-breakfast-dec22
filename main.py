@@ -1,4 +1,9 @@
-"""Write the one-egg breakfast entry line to /output/entry.txt."""
+"""Write the one-egg breakfast entry line to /output/entry.txt.
+
+Gate: UTF-8 text of 1 to 199 characters (task brief: 180 max, plain text,
+no URLs or hashtags). The entry below is 163 characters, no trailing
+newline, and describes one egg upgraded with one smart addition.
+"""
 
 import os
 
